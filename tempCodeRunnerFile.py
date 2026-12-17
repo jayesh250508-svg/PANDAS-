@@ -1,0 +1,5 @@
+print(type(df1))
+print(df.head(2))
+print(df.tail(1))
+print(df.dtypes)
+print(df.info())

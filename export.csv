@@ -1,0 +1,16 @@
+Emp_ID,Name,Department,City,Age,Salary,Join_Date,Performance_Score
+101,Aarav Sharma,IT,Mumbai,28.0,75000.0,2022-03-15,4.5
+102,Priya Patel,,Pune,32.0,62000.0,2021-07-01,4.2
+103,Rohan Verma,Sales,Delhi,26.0,55000.0,2023-01-10,3.8
+104,Sneha Iyer,Finance,,35.0,88000.0,2020-11-20,
+105,Vikram Singh,IT,Mumbai,29.0,,2022-08-05,4.1
+106,Ananya Das,Marketing,Kolkata,27.0,58000.0,,3.9
+107,Karan Mehta,Sales,Delhi,,53000.0,2023-06-18,3.5
+108,Neha Gupta,,Bangalore,31.0,,2021-02-28,4.6
+109,Siddharth Rao,Finance,Mumbai,40.0,95000.0,2019-09-14,4.9
+110,Pooja Nair,HR,,25.0,48000.0,2023-09-01,4.0
+103,Rohan Verma,Sales,Delhi,26.0,55000.0,2023-01-10,3.8
+111,Arjun Malhotra,Marketing,Delhi,33.0,67000.0,2021-12-03,
+112,Divya Krishnan,it,Bangalore,,79000.0,2022-05-19,4.4
+113,Rahul Joshi,Sales,Mumbai,28.0,,2022-10-11,3.7
+114,Meera Reddy,Finance,Hyderabad,36.0,91000.0,,4.7
